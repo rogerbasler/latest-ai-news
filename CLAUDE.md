@@ -83,6 +83,8 @@ client/src/data/archive.ts      frühere Ausgaben, neueste zuerst
 podcast/script.txt              gesprochenes Skript der aktuellen Folge
 client/public/podcast/          MP3 und Cover (MP3 wird von der Action ersetzt)
 automation/publish.sh           Build und Kopie nach docs/
+automation/podcast_story_video.py  Podcast-Teaser als Story-Video (MP4) für @thinkroger
+podcast/instagram/              Marker <Datum>.posted, wenn das Story-Video gepostet ist
 automation/tts_elevenlabs.py    Audio mit ElevenLabs, Rogers Stimme (läuft nur in GitHub Actions)
 automation/voice.json           Stimme, Modell, Einstellungen und KI-Deklaration
 .github/workflows/podcast.yml   Audio-Action
@@ -96,4 +98,13 @@ Nach dem Push der Ausgabe:
 1. `podcast/stories.json` neu schreiben (Format im Kopf von `automation/instagram_stories.py`): 7 Stories auf Englisch. 01 Titel (Kernaussage der Woche, ein Satz `sub`, kurze `note`), 02 bis 06 je die stärkste Meldung pro Rubrik (`kicker` = Rubrik, `headline` 5 bis 10 Wörter mit einer Betonung in [Klammern], `fact` 1 bis 2 Sätze nur mit Fakten aus dem geprüften Artikel, `note` 2 bis 5 Wörter Einordnung, `source`), 07 Abschluss mit Link zur Seite und zu thinkroger.substack.com. `date_label` z. B. `NOV 29, 2026`. Keine Gedankenstriche, gerade Anführungszeichen.
 2. Schriften laden (Anton, PermanentMarker, Montserrat variabel als `Montserrat-VF.ttf`) von raw.githubusercontent.com/google/fonts, dann `python3 -I automation/instagram_stories.py podcast/stories.json <fonts> <out>`. Jede Story ansehen (Read) und auf Überlappungen prüfen.
 3. Google Drive: Ordner "thinkRoger Instagram Stories" (ID 18z2VIEgzbZTxa70fwKC8EAuZhShtU9Qk), darin Unterordner `YYYY-MM-DD`, Dateien `YYYY-MM-DD_thinkroger_story_NN.jpg`. Vorher prüfen, dass es den Ordner noch nicht gibt.
-4. Gmail: eine E-Mail an Roger (roger@analytics-agentur.ch, niemand sonst) mit den 7 JPGs als Anhang, Betreff `thinkRoger Instagram Stories - AI News Weekly DD.MM.YYYY`, Liste der Stories, Sticker-Vorschlag und Drive-Link. Nie doppelt senden. Die Stories werden nicht selbst auf Instagram gepostet.
+4. Gmail: eine E-Mail an Roger (roger@analytics-agentur.ch, niemand sonst) mit den 7 JPGs als Anhang, Betreff `thinkRoger Instagram Stories - AI News Weekly DD.MM.YYYY`, Liste der Stories, Sticker-Vorschlag und Drive-Link. Nie doppelt senden. Die 7 Bild-Stories werden nicht selbst auf Instagram gepostet.
+
+## Podcast-Video als Story auf @thinkroger (Teil jedes Wochenlaufs, von Roger am 29.11.2026 freigegeben)
+
+Gepostet wird nur dieses eine Video, ausschliesslich auf dem Instagram-Konto @thinkroger, nie auf @fragroger oder Facebook.
+1. Warten, bis die Action `Podcast audio` das neue MP3 committet hat (Commit "Podcast audio - ..." nach dem Wochen-Commit), dann `git pull`.
+2. `python3 -I automation/podcast_story_video.py podcast/stories.json client/src/data/sampleData.ts client/public/podcast/latest-episode.mp3 <fonts> <out>` (gleiche Schriften wie die Stories). Ergebnis `podcast_story.mp4`, 1080 x 1920, der erste Absatz der Folge (Begrüssung und These der Woche, meist 20 bis 40 Sekunden) mit Audiogramm und Fortschrittsbalken. Der Bereich zwischen Fortschrittsbalken und Fusszeile bleibt frei für den Link-Sticker. Ein Standbild mit Read prüfen.
+3. Das MP4 zusätzlich als `YYYY-MM-DD_thinkroger_podcast_story.mp4` in den Drive-Unterordner der Woche legen.
+4. Posten über die Meta Business Suite in Rogers Chrome: "Story erstellen", unter "Teilen in" nur "thinkroger" (Instagram), Video hochladen, Link-Sticker `https://rogerbasler.github.io/latest-ai-news/` mit Text "Full episode" in die freie Fläche unter dem Fortschrittsbalken, sofort teilen, auf https://www.instagram.com/stories/thinkroger/ prüfen.
+5. Erst nach sichtbarer Bestätigung `podcast/instagram/YYYY-MM-DD.posted` anlegen (Zeitpunkt, "Podcast-Video auf @thinkroger", Link-Sticker ja/nein), committen ("Instagram podcast story posted - YYYY-MM-DD") und pushen. Fehlt die Datei, versucht der nächste Lauf am selben Sonntag es erneut. Nie doppelt posten.
