@@ -10,8 +10,7 @@ export const sampleData: WeeklyUpdate = {
       "This week: Nvidia reports material weaknesses in its controls, Anthropic delays its next model, OpenAI and Anthropic warn of cryptography weaknesses, an independent evaluator says OpenAI limits its access, and Canva cuts AI costs by renting GPUs. Presented by Roger Basler de Roca.",
     audioUrl: "/latest-ai-news/podcast/latest-episode.mp3",
     publishedAt: "2026-12-06",
-    duration: "13:30",
-    audioPending: true,
+    duration: "14:21",
   },
   articles: [
     {
