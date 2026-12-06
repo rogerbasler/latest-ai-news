@@ -1,51 +1,51 @@
 {
-  "date_label": "NOV 29, 2026",
+  "date_label": "DEC 6, 2026",
   "stories": [
     {
       "type": "title",
-      "headline": "AI reviews the work. Who reviews [the AI?]",
-      "sub": "Nvidia reinstates its CEO, Anthropic lets agents approve code, and a survey shows AI agents reviewing the code they wrote themselves.",
-      "note": "verification is the scarce resource"
+      "headline": "Everyone promises control. Few let others [check.]",
+      "sub": "Nvidia admits weak internal controls, AI labs publish essays on human control, and an independent evaluator says its access is limited.",
+      "note": "access is the test"
     },
     {
       "type": "story",
       "kicker": "AI News of the Week",
-      "headline": "Nvidia brings Jensen Huang back after [11 days.]",
-      "fact": "The board voted unanimously, six days after ruling out his return. The independent investigation opened on November 8 is still running.",
-      "note": "leader back, question open",
-      "source": "VentureBeat"
-    },
-    {
-      "type": "story",
-      "kicker": "AI Tools and Startups",
-      "headline": "Claude Ship lets AI agents [approve] code changes.",
-      "fact": "Teams write their approval policy in natural language as a file in the repository. Anthropic recommends observe-only mode first.",
-      "note": "who writes the policy?",
+      "headline": "Nvidia admits [material weaknesses] in its controls.",
+      "fact": "The filing says senior management failed to set an appropriate tone at the top. Hotline reports were not escalated.",
+      "note": "a hotline nobody reads",
       "source": "TechCrunch"
     },
     {
       "type": "story",
+      "kicker": "AI Tools and Startups",
+      "headline": "Nine models, one trap, [zero] solved it.",
+      "fact": "In VentureBeat's debugging test, two bugs cancelled each other out. None of the 27 attempts across nine models found them.",
+      "note": "plausible is not checked",
+      "source": "VentureBeat"
+    },
+    {
+      "type": "story",
       "kicker": "Regulation and Ethics",
-      "headline": "42 state AGs fight the sale of [private chats.]",
-      "fact": "Character.AI's bankruptcy auction on December 1 covers chat histories from more than 21 million US accounts, say the attorneys general.",
-      "note": "chats are assets",
+      "headline": "OpenAI's evaluator says its access is [limited.]",
+      "fact": "Apollo Research says its safety review covers one part of one model's training. OpenAI calls that a mischaracterization.",
+      "note": "who checks the checkers?",
       "source": "TechCrunch"
     },
     {
       "type": "story",
       "kicker": "Voices and Perspectives",
-      "headline": "OpenAI's chief scientist proposes [common limits.]",
-      "fact": "Jakub Pachocki suggests perplexity as a shared yardstick between labs. The post concedes it is hard to compare across labs.",
-      "note": "a proposal, not a standard",
-      "source": "OpenAI Blog"
+      "headline": "AI makes code cheap. Review stays [expensive.]",
+      "fact": "In a GitHub pilot, 9,791 AI findings became 99 reports. Maintainers had fixed 55 of them.",
+      "note": "the bottleneck moved",
+      "source": "The Register"
     },
     {
       "type": "story",
       "kicker": "Business and Society",
-      "headline": "[47%] let AI agents review their own code.",
-      "fact": "Only 14% have consistent review standards for AI code. LeadDev survey of 377 respondents, sponsored by CodeRabbit.",
-      "note": "speed outruns understanding",
-      "source": "VentureBeat"
+      "headline": "Canva cuts some AI costs by [85 percent.]",
+      "fact": "A small custom model on GPUs rented by the hour now reviews its images. Median latency fell from 3.5 s to 0.24 s.",
+      "note": "billing model matters",
+      "source": "The Register"
     },
     {
       "type": "cta",
