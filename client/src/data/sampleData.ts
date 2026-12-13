@@ -10,8 +10,7 @@ export const sampleData: WeeklyUpdate = {
       "This week: Microsoft calls for AI laws, Anthropic raises its own risk ratings, OpenAI's chief scientist asks for a stopping point, Senator Hawley proposes a data center moratorium, and a health insurer spends more on AI than it saves on software. Presented by Roger Basler de Roca.",
     audioUrl: "/latest-ai-news/podcast/latest-episode.mp3",
     publishedAt: "2026-12-13",
-    duration: "13:30",
-    audioPending: true,
+    duration: "13:55",
   },
   articles: [
     {
