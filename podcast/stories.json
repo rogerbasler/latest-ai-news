@@ -1,51 +1,51 @@
 {
-  "date_label": "DEC 6, 2026",
+  "date_label": "DEC 13, 2026",
   "stories": [
     {
       "type": "title",
-      "headline": "Everyone promises control. Few let others [check.]",
-      "sub": "Nvidia admits weak internal controls, AI labs publish essays on human control, and an independent evaluator says its access is limited.",
-      "note": "access is the test"
+      "headline": "Everyone wants a brake. Nobody wants to [brake first.]",
+      "sub": "Microsoft asks for AI laws, OpenAI's chief scientist wants a stopping point, and Anthropic raises its own risk ratings.",
+      "note": "who presses it?"
     },
     {
       "type": "story",
       "kicker": "AI News of the Week",
-      "headline": "Nvidia admits [material weaknesses] in its controls.",
-      "fact": "The filing says senior management failed to set an appropriate tone at the top. Hotline reports were not escalated.",
-      "note": "a hotline nobody reads",
-      "source": "TechCrunch"
+      "headline": "Anthropic raises its own [risk ratings.]",
+      "fact": "Misalignment risk is now rated low, not very low. Risk from automated AI research is now uncertain, not low.",
+      "note": "confidence going down",
+      "source": "Anthropic"
     },
     {
       "type": "story",
       "kicker": "AI Tools and Startups",
-      "headline": "Nine models, one trap, [zero] solved it.",
-      "fact": "In VentureBeat's debugging test, two bugs cancelled each other out. None of the 27 attempts across nine models found them.",
-      "note": "plausible is not checked",
+      "headline": "Google's agents get their own [email address.]",
+      "fact": "Team agents in Workspace get their own account and start with no access to private data.",
+      "note": "agents as colleagues",
       "source": "VentureBeat"
     },
     {
       "type": "story",
       "kicker": "Regulation and Ethics",
-      "headline": "OpenAI's evaluator says its access is [limited.]",
-      "fact": "Apollo Research says its safety review covers one part of one model's training. OpenAI calls that a mischaracterization.",
-      "note": "who checks the checkers?",
+      "headline": "A Republican senator wants a [data centre pause.]",
+      "fact": "Hawley's bill halts construction for a year unless operators cover all utility costs and allow community input.",
+      "note": "the brake comes locally",
       "source": "TechCrunch"
     },
     {
       "type": "story",
       "kicker": "Voices and Perspectives",
-      "headline": "AI makes code cheap. Review stays [expensive.]",
-      "fact": "In a GitHub pilot, 9,791 AI findings became 99 reports. Maintainers had fixed 55 of them.",
-      "note": "the bottleneck moved",
-      "source": "The Register"
+      "headline": "OpenAI's chief scientist wants a [stopping point.]",
+      "fact": "Jakub Pachocki says labs should not train systems they cannot control, but warns against slowing down alone.",
+      "note": "not me first",
+      "source": "MIT Technology Review"
     },
     {
       "type": "story",
       "kicker": "Business and Society",
-      "headline": "Canva cuts some AI costs by [85 percent.]",
-      "fact": "A small custom model on GPUs rented by the hour now reviews its images. Median latency fell from 3.5 s to 0.24 s.",
-      "note": "billing model matters",
-      "source": "The Register"
+      "headline": "AI costs more than the software it [replaces.]",
+      "fact": "Curative pays OpenAI and Anthropic about $2M a month and expects to save about $10M a year on software.",
+      "note": "compare with salaries",
+      "source": "VentureBeat"
     },
     {
       "type": "cta",
