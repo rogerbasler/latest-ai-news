@@ -1,51 +1,51 @@
 {
-  "date_label": "DEC 13, 2026",
+  "date_label": "DEC 20, 2026",
   "stories": [
     {
       "type": "title",
-      "headline": "Everyone wants a brake. Nobody wants to [brake first.]",
-      "sub": "Microsoft asks for AI laws, OpenAI's chief scientist wants a stopping point, and Anthropic raises its own risk ratings.",
-      "note": "who presses it?"
+      "headline": "Labs talk about pace. Markets set [the speed.]",
+      "sub": "Banks price in Anthropic's acceleration, small models get cheaper, and leading companies pull away.",
+      "note": "who decides?"
     },
     {
       "type": "story",
       "kicker": "AI News of the Week",
-      "headline": "Anthropic raises its own [risk ratings.]",
-      "fact": "Misalignment risk is now rated low, not very low. Risk from automated AI research is now uncertain, not low.",
-      "note": "confidence going down",
-      "source": "Anthropic"
+      "headline": "Anthropic slows down. Wall Street [speeds up.]",
+      "fact": "JPMorgan and Wells Fargo project over $1 trillion in annual revenue for Anthropic by 2031.",
+      "note": "the pause is priced in",
+      "source": "TechCrunch"
     },
     {
       "type": "story",
       "kicker": "AI Tools and Startups",
-      "headline": "Google's agents get their own [email address.]",
-      "fact": "Team agents in Workspace get their own account and start with no access to private data.",
-      "note": "agents as colleagues",
+      "headline": "Mistral's small model runs on [one GPU.]",
+      "fact": "Mistral 5 Nano runs on a single H100 and beats the former flagship Large 4 on the Intelligence Index.",
+      "note": "check the licence",
       "source": "VentureBeat"
     },
     {
       "type": "story",
       "kicker": "Regulation and Ethics",
-      "headline": "A Republican senator wants a [data centre pause.]",
-      "fact": "Hawley's bill halts construction for a year unless operators cover all utility costs and allow community input.",
-      "note": "the brake comes locally",
+      "headline": "Former researchers say safety rules [bent.]",
+      "fact": "Sworn statements say launch teams approved their own safety cases and a policy changed days before a launch.",
+      "note": "who checks the checkers?",
       "source": "TechCrunch"
     },
     {
       "type": "story",
       "kicker": "Voices and Perspectives",
-      "headline": "OpenAI's chief scientist wants a [stopping point.]",
-      "fact": "Jakub Pachocki says labs should not train systems they cannot control, but warns against slowing down alone.",
-      "note": "not me first",
-      "source": "MIT Technology Review"
+      "headline": "Delegation can turn into [dependence.]",
+      "fact": "OpenAI's head of alignment argues slower progress may be worth it if humans keep understanding AI.",
+      "note": "keep practising",
+      "source": "OpenAI"
     },
     {
       "type": "story",
       "kicker": "Business and Society",
-      "headline": "AI costs more than the software it [replaces.]",
-      "fact": "Curative pays OpenAI and Anthropic about $2M a month and expects to save about $10M a year on software.",
-      "note": "compare with salaries",
-      "source": "VentureBeat"
+      "headline": "The AI gap between companies [keeps widening.]",
+      "fact": "OpenAI's enterprise data shows the usage gap between leading and typical firms grew from 4.9x to 8.1x since May.",
+      "note": "depth beats access",
+      "source": "OpenAI"
     },
     {
       "type": "cta",
