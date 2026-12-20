@@ -10,8 +10,7 @@ export const sampleData: WeeklyUpdate = {
       "This week: Wall Street bets on Anthropic's acceleration while the company talks about pacing, OpenAI's Skydive takes over the desktop, Mistral and DeepSeek push capable open-weight models, former researchers testify about bent safety rules, and OpenAI's own data shows the gap between companies widening. Presented by Roger Basler de Roca.",
     audioUrl: "/latest-ai-news/podcast/latest-episode.mp3",
     publishedAt: "2026-12-20",
-    duration: "12:30",
-    audioPending: true,
+    duration: "14:31",
   },
   articles: [
     {
