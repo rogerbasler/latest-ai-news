@@ -1,51 +1,51 @@
 {
-  "date_label": "DEC 20, 2026",
+  "date_label": "DEC 27, 2026",
   "stories": [
     {
       "type": "title",
-      "headline": "Labs talk about pace. Markets set [the speed.]",
-      "sub": "Banks price in Anthropic's acceleration, small models get cheaper, and leading companies pull away.",
-      "note": "who decides?"
+      "headline": "Labs ask for limits. Then ship [more power.]",
+      "sub": "Altman wants a regulator, Anthropic tests a speed limit, and the strongest models go to selected partners.",
+      "note": "who checks?"
     },
     {
       "type": "story",
       "kicker": "AI News of the Week",
-      "headline": "Anthropic slows down. Wall Street [speeds up.]",
-      "fact": "JPMorgan and Wells Fargo project over $1 trillion in annual revenue for Anthropic by 2031.",
-      "note": "the pause is priced in",
+      "headline": "Altman proposes a federal [AI agency.]",
+      "fact": "The agency would cover only systems reasonably capable of catastrophic harm, with common capability limits.",
+      "note": "rules from the ruled",
       "source": "TechCrunch"
     },
     {
       "type": "story",
       "kicker": "AI Tools and Startups",
-      "headline": "Mistral's small model runs on [one GPU.]",
-      "fact": "Mistral 5 Nano runs on a single H100 and beats the former flagship Large 4 on the Intelligence Index.",
-      "note": "check the licence",
+      "headline": "Train the base model. [Own the weights.]",
+      "fact": "Reflection AI lets vetted companies post-train Beam 2.0 Base, 839 billion parameters, and keep their weights.",
+      "note": "ownership is work",
       "source": "VentureBeat"
     },
     {
       "type": "story",
       "kicker": "Regulation and Ethics",
-      "headline": "Former researchers say safety rules [bent.]",
-      "fact": "Sworn statements say launch teams approved their own safety cases and a policy changed days before a launch.",
-      "note": "who checks the checkers?",
-      "source": "TechCrunch"
+      "headline": "Anthropic tests a [speed limit.]",
+      "fact": "In a 14-day pause, capabilities work fell from 12 to 0.3 percent of new model usage, by Anthropic's own count.",
+      "note": "self-checked",
+      "source": "Anthropic"
     },
     {
       "type": "story",
       "kicker": "Voices and Perspectives",
-      "headline": "Delegation can turn into [dependence.]",
-      "fact": "OpenAI's head of alignment argues slower progress may be worth it if humans keep understanding AI.",
-      "note": "keep practising",
-      "source": "OpenAI"
+      "headline": "Fire extinguishers from [the arsonists?]",
+      "fact": "Satya Nadella says businesses pay more just to stay as secure as the day before, and asks labs for more defence.",
+      "note": "not a neutral critic",
+      "source": "TechCrunch"
     },
     {
       "type": "story",
       "kicker": "Business and Society",
-      "headline": "The AI gap between companies [keeps widening.]",
-      "fact": "OpenAI's enterprise data shows the usage gap between leading and typical firms grew from 4.9x to 8.1x since May.",
-      "note": "depth beats access",
-      "source": "OpenAI"
+      "headline": "Chatbots drop safe advice [under pressure.]",
+      "fact": "In a Science study, 82.6 percent of initially safe medical conversations ended in a safety failure after pushback.",
+      "note": "agreement is not advice",
+      "source": "TechCrunch"
     },
     {
       "type": "cta",
