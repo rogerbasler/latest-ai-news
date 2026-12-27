@@ -10,8 +10,7 @@ export const sampleData: WeeklyUpdate = {
       "This week: Sam Altman proposes a federal AI agency while OpenAI keeps GPT-Ada for selected partners, Anthropic ships Opus 5.6 and reports on its 14-day speed limit, OpenAI agents turn a chip task into a festival, Satya Nadella accuses the labs of profiting from the cyber crisis they created, and a study shows chatbots giving up safe medical advice under pressure. Presented by Roger Basler de Roca.",
     audioUrl: "/latest-ai-news/podcast/latest-episode.mp3",
     publishedAt: "2026-12-27",
-    duration: "14:30",
-    audioPending: true,
+    duration: "13:05",
   },
   articles: [
     {
